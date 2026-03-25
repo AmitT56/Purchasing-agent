@@ -1,5 +1,10 @@
 # Smart Purchasing & Logistics Agent
 
+This is a **multi-AI-agent** project (an agent pipeline):
+- `extractor` (Gemini) -> structured JSON items
+- `pricing` (Tavily) -> store availability + best-effort pricing
+- `validator` -> sanity checks before displaying results
+
 AI-powered mini app that:
 - Extracts requested items from free Hebrew/English text into structured JSON.
 - Searches for store offers and best-effort prices using Tavily.
